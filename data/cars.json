@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T22:05:31Z",
+  "updatedAt": "2026-12-06T12:46:24Z",
   "source": "carwale+curated",
   "cars": [
     {
@@ -601,6 +601,24 @@
       "bodyStyleId": 9
     },
     {
+      "id": "alpha",
+      "brand": "Honda",
+      "short": "Alpha",
+      "name": "Honda Alpha",
+      "variant": "Mid–high trim · confirm dealer",
+      "price": 1494000,
+      "fuel": "Petrol",
+      "mileage": "— kmpl",
+      "note": "Auto-imported from CarWale — confirm Jaipur on-road & features.",
+      "ventilated": false,
+      "wirelessCarplay": true,
+      "rearBlinds": false,
+      "powerSeat": false,
+      "source": "carwale",
+      "sourceModelId": 3527,
+      "bodyStyleId": 6
+    },
+    {
       "id": "elevate",
       "brand": "Honda",
       "short": "Elevate",
@@ -838,6 +856,24 @@
       "rearBlinds": true,
       "powerSeat": true,
       "sourceModelId": 1359,
+      "bodyStyleId": 6
+    },
+    {
+      "id": "combat",
+      "brand": "JSW",
+      "short": "Combat",
+      "name": "JSW Combat",
+      "variant": "Mid–high trim · confirm dealer",
+      "price": 4099000,
+      "fuel": "Petrol",
+      "mileage": "— kmpl",
+      "note": "Auto-imported from CarWale — confirm Jaipur on-road & features.",
+      "ventilated": false,
+      "wirelessCarplay": true,
+      "rearBlinds": false,
+      "powerSeat": false,
+      "source": "carwale",
+      "sourceModelId": 3664,
       "bodyStyleId": 6
     },
     {
@@ -2689,7 +2725,7 @@
       "short": "Harrier EV",
       "name": "Tata Harrier EV",
       "variant": "Mid–high trim · confirm dealer",
-      "price": 1814000,
+      "price": 1819000,
       "fuel": "Petrol",
       "mileage": "— kmpl",
       "note": "Auto-imported from CarWale — confirm Jaipur on-road & features.",
@@ -2808,7 +2844,7 @@
       "short": "Sierra",
       "name": "Tata Sierra",
       "variant": "Mid–high trim · confirm dealer",
-      "price": 1149000,
+      "price": 1159000,
       "fuel": "Petrol",
       "mileage": "— kmpl",
       "note": "Auto-imported from CarWale — confirm Jaipur on-road & features.",
@@ -2826,7 +2862,7 @@
       "short": "Sierra EV",
       "name": "Tata Sierra EV",
       "variant": "Mid–high trim · confirm dealer",
-      "price": 1536000,
+      "price": 1544000,
       "fuel": "Petrol",
       "mileage": "— kmpl",
       "note": "Auto-imported from CarWale — confirm Jaipur on-road & features.",
