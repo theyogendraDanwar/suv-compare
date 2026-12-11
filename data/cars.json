@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T12:46:24Z",
+  "updatedAt": "2026-12-11T20:18:53Z",
   "source": "carwale+curated",
   "cars": [
     {
@@ -1820,6 +1820,24 @@
       "rearBlinds": false,
       "powerSeat": true,
       "sourceModelId": 2035,
+      "bodyStyleId": 6
+    },
+    {
+      "id": "xev-9e",
+      "brand": "Mahindra",
+      "short": "XEV 9e Stiluxe",
+      "name": "Mahindra XEV 9e Stiluxe",
+      "variant": "Mid–high trim · confirm dealer",
+      "price": 1820000,
+      "fuel": "Petrol",
+      "mileage": "— kmpl",
+      "note": "Auto-imported from CarWale — confirm Jaipur on-road & features.",
+      "ventilated": false,
+      "wirelessCarplay": true,
+      "rearBlinds": false,
+      "powerSeat": false,
+      "source": "carwale",
+      "sourceModelId": 4192,
       "bodyStyleId": 6
     },
     {
